@@ -12,50 +12,51 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.css" rel="stylesheet" integrity="sha384-4dDVqFXqo6x4FK1oShAJhyqDCxAdfIi+HIlq/A7PaZFeN4LQEs1pnAocMtsPQceu" crossorigin="anonymous">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
 
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom py-3" aria-label="Menu principal">
             <div class="container-fluid px-4">
-                
-                <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+
+                <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#conteudo">
                     <i class="bi bi-wallet-fill" aria-hidden="true"></i> OnePay
                 </a>
-                
+
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Abrir menu de navegação">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <div class="collapse navbar-collapse justify-content-between" id="navbarContent">
-                    
+
                     <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
-                        <li class="nav-item"><a class="nav-link" href="#">Login</a></li>
-                        <li class="nav-item"><a class="nav-link active fw-bold border-bottom-custom" aria-current="page" href="#">Início</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Pix</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Despesas</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#">Ajustes</a></li>
+                        <li class="nav-item"><button class="nav-link prototype-action" type="button" data-action="Login">Login</button></li>
+                        <li class="nav-item"><a class="nav-link active fw-bold border-bottom-custom" aria-current="page" href="#conteudo">Início</a></li>
+                        <li class="nav-item"><button class="nav-link prototype-action" type="button" data-action="Pix">Pix</button></li>
+                        <li class="nav-item"><button class="nav-link prototype-action" type="button" data-action="Despesas">Despesas</button></li>
+                        <li class="nav-item"><button class="nav-link prototype-action" type="button" data-action="Ajustes">Ajustes</button></li>
                     </ul>
 
                     <div class="d-flex align-items-center justify-content-center gap-3 text-white">
                         <span class="fw-semibold d-none d-lg-block me-2">Fernando Soares</span>
-                        
-                        <button class="btn btn-link text-white p-0" aria-label="Notificações">
+
+                        <button class="btn btn-link text-white p-0 prototype-action" type="button" data-action="Notificações" aria-label="Notificações">
                             <i class="bi bi-bell-fill fs-5" aria-hidden="true"></i>
                         </button>
-                        <button class="btn btn-link text-white p-0" aria-label="Perfil do Usuário">
+                        <button class="btn btn-link text-white p-0 prototype-action" type="button" data-action="Perfil do Usuário" aria-label="Perfil do Usuário">
                             <i class="bi bi-person-circle fs-5" aria-hidden="true"></i>
                         </button>
-                        <button class="btn btn-link text-white p-0" aria-label="Suporte">
+                        <button class="btn btn-link text-white p-0 prototype-action" type="button" data-action="Suporte" aria-label="Suporte">
                             <i class="bi bi-headset fs-5" aria-hidden="true"></i>
                         </button>
-                        <button class="btn btn-link text-white p-0" aria-label="Configurações">
+                        <button class="btn btn-link text-white p-0 prototype-action" type="button" data-action="Configurações" aria-label="Configurações">
                             <i class="bi bi-gear-fill fs-5" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -64,7 +65,9 @@
         </nav>
     </header>
 
-    <main class="container my-4">
+    <main class="container my-4" id="conteudo" tabindex="-1">
+        <p class="prototype-banner" role="note"><strong>Protótipo visual:</strong> saldo, nomes e atividades são fictícios. Nenhuma movimentação financeira é realizada nesta página.</p>
+        <p class="visually-hidden" id="prototype-status" aria-live="polite"></p>
 
         <section class="bg-primary-custom text-white rounded-4 p-5 text-center shadow mb-4" aria-labelledby="saldo-label">
             <p id="saldo-label" class="fs-5 mb-1 opacity-75">Saldo Disponível</p>
@@ -74,66 +77,66 @@
         <section aria-label="Ações rápidas">
             <div class="row g-3 mb-4">
                 <div class="col-6 col-md-4">
-                    <a href="#" class="card border-0 shadow-sm h-100 py-3 rounded-4 action-card text-decoration-none">
+                    <button type="button" data-action="Cofrinhos" class="card border-0 shadow-sm h-100 w-100 py-3 rounded-4 action-card prototype-action">
                         <div class="card-body text-center text-primary-custom">
                             <i class="bi bi-piggy-bank-fill fs-2" aria-hidden="true"></i>
                             <p class="mt-2 mb-0 fw-bold text-dark">Cofrinhos</p>
                         </div>
-                    </a>
+                    </button>
                 </div>
-                
+
                 <div class="col-6 col-md-4">
-                    <a href="#" class="card border-0 shadow-sm h-100 py-3 rounded-4 action-card text-decoration-none">
+                    <button type="button" data-action="Pix" class="card border-0 shadow-sm h-100 w-100 py-3 rounded-4 action-card prototype-action">
                         <div class="card-body text-center text-primary-custom">
                             <i class="bi bi-lightning-charge-fill fs-2" aria-hidden="true"></i>
                             <p class="mt-2 mb-0 fw-bold text-dark">Pix</p>
                         </div>
-                    </a>
+                    </button>
                 </div>
 
                 <div class="col-6 col-md-4">
-                    <a href="#" class="card border-0 shadow-sm h-100 py-3 rounded-4 action-card text-decoration-none">
+                    <button type="button" data-action="Depósitos" class="card border-0 shadow-sm h-100 w-100 py-3 rounded-4 action-card prototype-action">
                         <div class="card-body text-center text-primary-custom">
                             <i class="bi bi-plus-lg fs-2" aria-hidden="true"></i>
                             <p class="mt-2 mb-0 fw-bold text-dark">Depósitos</p>
                         </div>
-                    </a>
+                    </button>
                 </div>
 
                 <div class="col-6 col-md-4">
-                    <a href="#" class="card border-0 shadow-sm h-100 py-3 rounded-4 action-card text-decoration-none">
+                    <button type="button" data-action="Pagamentos" class="card border-0 shadow-sm h-100 w-100 py-3 rounded-4 action-card prototype-action">
                         <div class="card-body text-center text-primary-custom">
                             <i class="bi bi-currency-dollar fs-2" aria-hidden="true"></i>
                             <p class="mt-2 mb-0 fw-bold text-dark">Pagamentos</p>
                         </div>
-                    </a>
+                    </button>
                 </div>
 
                 <div class="col-6 col-md-4">
-                    <a href="#" class="card border-0 shadow-sm h-100 py-3 rounded-4 action-card text-decoration-none">
+                    <button type="button" data-action="Investimentos" class="card border-0 shadow-sm h-100 w-100 py-3 rounded-4 action-card prototype-action">
                         <div class="card-body text-center text-primary-custom">
                             <i class="bi bi-graph-up-arrow fs-2" aria-hidden="true"></i>
                             <p class="mt-2 mb-0 fw-bold text-dark">Investimentos</p>
                         </div>
-                    </a>
+                    </button>
                 </div>
 
                 <div class="col-6 col-md-4">
-                    <a href="#" class="card border-0 shadow-sm h-100 py-3 rounded-4 action-card text-decoration-none">
+                    <button type="button" data-action="Relatórios" class="card border-0 shadow-sm h-100 w-100 py-3 rounded-4 action-card prototype-action">
                         <div class="card-body text-center text-primary-custom">
                             <i class="bi bi-file-text-fill fs-2" aria-hidden="true"></i>
                             <p class="mt-2 mb-0 fw-bold text-dark">Relatórios</p>
                         </div>
-                    </a>
+                    </button>
                 </div>
             </div>
         </section>
 
         <section class="bg-white rounded-4 p-4 shadow-sm" aria-labelledby="atividades-title">
-            <h5 id="atividades-title" class="fw-bold mb-4">Últimas atividades</h5>
-            
+            <h2 id="atividades-title" class="h5 fw-bold mb-4">Últimas atividades</h2>
+
             <ul class="list-unstyled mb-0 list-atividades">
-                
+
                 <li>
                     <div class="d-flex justify-content-between align-items-center">
                         <div class="d-flex align-items-center gap-3">
@@ -229,5 +232,6 @@
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="js/app.js" defer></script>
 </body>
 </html>
