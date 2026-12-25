@@ -34,7 +34,7 @@ class OnePayPremiumTest(unittest.TestCase):
 
     def test_heading_order_and_landmarks(self):
         self.assertEqual(re.findall(r"<(h[1-6])\b", HTML),
-                         ["h1", "h2", "h3", "h3", "h3", "h2", "h2", "h2", "h2"])
+                         ["h1", "h2", "h3", "h3", "h3", "h2", "h3", "h3", "h3", "h2", "h2", "h2", "h2"])
         self.assertIn('class="skip-link"', HTML)
         self.assertIn('id="conteudo"', HTML)
 
@@ -50,6 +50,13 @@ class OnePayPremiumTest(unittest.TestCase):
     def test_js_has_no_dangerous_sinks(self):
         for sink in ("innerHTML", "eval(", "document.write"):
             self.assertNotIn(sink, JS)
+
+    def test_normal_premium_and_simple_mode(self):
+        for marker in ("OnePay Normal", "OnePay Premium", "Modo simples",
+                       'id="youngModeBtn"', 'id="simpleModeBtn"'):
+            self.assertIn(marker, HTML)
+        self.assertIn("body.simple", CSS)
+        self.assertIn("setMode", JS)
 
     def test_accessibility_css(self):
         self.assertIn(":focus-visible", CSS)
