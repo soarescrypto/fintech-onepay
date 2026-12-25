@@ -50,6 +50,23 @@ responsabilidade de responder, todo dia: "estou bem ou estou em risco? qual
 - Crédito responsável: limite que cresce com comportamento, renegociação
   proativa antes do atraso, custo total sempre visível.
 
+## Normal, Premium, jovens e idosos
+
+O OnePay tem duas camadas claras:
+
+- **OnePay Normal (grátis):** serviço completo para o dia a dia — conta, Pix,
+  cartão, metas, Radar básico e educação financeira. É a porta de entrada,
+  pensada principalmente para os jovens: rápida, visual e no celular.
+- **OnePay Premium (assinatura):** para quem deseja assinar e quer mais —
+  piloto automático completo, Open Finance total, cashback que investe, conta
+  global, seguros e suporte prioritário.
+
+A mesma conta atende jovens e pessoas mais velhas com duas experiências:
+**Modo jovem**, dinâmico e gamificado com responsabilidade; e **Modo
+simples**, com letras grandes, botões amplos, linguagem direta, confirmação
+reforçada em operações sensíveis e ajuda humana fácil de encontrar.
+Acessibilidade não é plano pago: está no Normal e no Premium.
+
 ## Assinaturas (hipótese de preço)
 
 | Plano | Preço/mês | Para quem | Entrega principal |
