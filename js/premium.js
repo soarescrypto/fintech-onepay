@@ -107,3 +107,16 @@ function renderPlans() {
 monthlyBtn.addEventListener('click', () => { cycle = 'monthly'; renderPlans(); });
 annualBtn.addEventListener('click', () => { cycle = 'annual'; renderPlans(); });
 renderPlans();
+
+// Modo jovem / Modo simples (acessibilidade para pessoas mais velhas)
+const youngModeBtn = document.getElementById('youngModeBtn');
+const simpleModeBtn = document.getElementById('simpleModeBtn');
+function setMode(simple) {
+  document.body.classList.toggle('simple', simple);
+  youngModeBtn.classList.toggle('on', !simple);
+  simpleModeBtn.classList.toggle('on', simple);
+  youngModeBtn.setAttribute('aria-pressed', String(!simple));
+  simpleModeBtn.setAttribute('aria-pressed', String(simple));
+}
+youngModeBtn.addEventListener('click', () => setMode(false));
+simpleModeBtn.addEventListener('click', () => setMode(true));

@@ -67,3 +67,13 @@ input[type="range"] { width: 100%; margin: 18px 0; }
 @media (prefers-reduced-motion: reduce) {
     * { transition: none; }
 }
+
+/* Modo simples: acessibilidade para pessoas mais velhas. */
+.mode-toggle { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+body.simple { font-size: 20px; line-height: 1.7; }
+body.simple .sub, body.simple .lead, body.simple .card p { font-size: 21px; color: #dbeafe; }
+body.simple h1 { font-size: clamp(38px, 6vw, 58px); letter-spacing: -1px; }
+body.simple .grid, body.simple .plans { grid-template-columns: 1fr; }
+body.simple button, body.simple .cta, body.simple .subitem { min-height: 56px; font-size: 19px; }
+body.simple .badge { font-size: 16px; }
+body.simple .icon { display: none; }
