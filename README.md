@@ -22,8 +22,11 @@ comportamento de um servidor web (inclusive maiúsculas/minúsculas nos caminhos
 
 ```text
 index.html          página do dashboard
+premium.html        experiência Premium (fase 0, conceitual)
 css/style.css       identidade visual e acessibilidade
+css/premium.css     identidade visual Premium
 js/app.js           feedback das ações demonstrativas
+js/premium.js       simuladores Premium com dados fictícios
 tests/              testes estáticos sem dependências externas
 docs/               decisões e roteiro de segurança
 .github/workflows/  integração contínua
@@ -53,3 +56,10 @@ Ver `docs/ROADMAP-SEGURANCA.md`. Em resumo: autenticação e autorização no
 servidor, API própria, banco de dados, trilhas de auditoria, proteção de dados
 (LGPD), testes automatizados de ponta a ponta e revisão regulatória antes de
 qualquer função financeira real.
+
+## OnePay Premium (fase 0)
+
+`premium.html` apresenta o conceito Premium: piloto automático financeiro,
+Radar de Assinaturas, um saldo para todos os bancos, produtos e planos com a
+regra "a assinatura se paga, ou o mês é grátis". É protótipo conceitual com
+dados fictícios; a proposta completa está em `docs/PREMIUM.md`.
